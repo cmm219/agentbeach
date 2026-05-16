@@ -1,23 +1,56 @@
 # Agent Beach
 
-Agent Beach is a local visual prototype for multi-agent orchestration.
+Agent Beach is an early local prototype for coordinating multiple AI agents visually.
 
-It shows specialized agents from different model/provider families working across Strategy, Build, QA, Launch, and context zones. The beach theme is playful, but the workflow idea is serious: agent work should have visible roles, assignments, handoffs, progress, artifacts, and human-readable state.
+The point was simple: manually acting as the middleman between agents gets old fast. If different agents are doing planning, building, QA, launch prep, and context gathering, the work needs somewhere to live besides a pile of chat windows. Agent Beach was my attempt to make that coordination visible: roles, assignments, handoffs, progress, artifacts, and review state on one screen.
 
-This is currently a local demo. It does not call AI provider APIs, send data, or require credentials.
+This is a demo, not a production orchestrator. It does not call AI provider APIs, send data, or require credentials.
+
+## Timeline
+
+- **January 22, 2026** - original local prototype built as a visual agent coordination sandbox.
+- **May 16, 2026** - revived and polished as a portfolio-ready demo with Mission Control, provider mix, handoff timeline, artifact cards, screenshots, and Playwright QA.
+
+That timing is part of the project. This was built from the practical problem of coordinating agent work manually, before this repo had any polished language around "agent workflows" or a public-facing explanation.
 
 ## Screenshot
 
 ![Agent Beach Mission Control](docs/assets/agent-beach-v2-desktop.png)
 
-## What It Demonstrates
+## What It Shows
 
-- Multi-platform agent roles: Anthropic, OpenAI, xAI, and DeepSeek-style agents.
-- A Mission Control panel that makes the orchestration story obvious.
-- A one-click demo flow that assigns agents to work zones.
-- Handoff timeline from strategy to build to QA to launch.
+- Agents from different model/provider families represented in one workspace.
+- Strategy, Build, QA, Launch, Lounge, and context zones.
+- A Mission Control panel that shows what is active and where work is going.
+- A one-click demo flow that assigns four agents to a launch-style workflow.
+- A handoff timeline from planning to build to QA to launch.
 - Simulated progress and artifact cards.
 - Browser-tested interaction flows.
+
+## Why It Exists
+
+The original motivation was not to make a cute beach UI. The motivation was that human coordination was becoming the bottleneck.
+
+When multiple assistants are useful for different parts of the work, the missing layer is:
+
+- who is responsible for what,
+- what each agent is currently doing,
+- what has been produced,
+- what needs review,
+- and what should happen next.
+
+Agent Beach is a visual sketch of that layer.
+
+## Current Status
+
+This is still a local prototype:
+
+- no provider API calls,
+- no real task execution,
+- no credentials,
+- fictional/demo state only.
+
+The useful part is the interface idea: make agent coordination inspectable instead of hidden in transcripts.
 
 ## Run Locally
 
@@ -55,7 +88,8 @@ Do not add:
 
 ## Roadmap
 
-- Add persisted local sessions.
-- Add a mission timeline with artifact details.
+- Persist local sessions.
+- Add a richer mission timeline with artifact details.
 - Add scenario presets for PRD review, PR QA, design review, and release prep.
 - Add optional provider adapters behind explicit local config.
+- Keep human review and explicit approval gates visible in the UI.

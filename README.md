@@ -4,16 +4,18 @@ Agent Beach is an early local prototype for coordinating multiple AI agents visu
 
 The point was simple: manually acting as the middleman between agents gets old fast. If different agents are doing planning, building, QA, launch prep, and context gathering, the work needs somewhere to live besides a pile of chat windows. Agent Beach was my attempt to make that coordination visible: roles, assignments, handoffs, progress, artifacts, and review state on one screen.
 
-At the time, GPT was the strongest practical layer I had for orchestrating and running groups of agents. Agent Beach came from that workflow: use GPT as the coordinator, route specialized agents into roles, then make the state of that work visible instead of keeping it scattered across conversations.
+At the time, GPT was the most practical model I had for routing between agents and holding the coordination thread. Agent Beach came from that workflow: use GPT as the coordinator, route specialized agents into roles, then make the state of that work visible instead of keeping it scattered across conversations.
+
+Plenty of people were circling the same problem from different angles. This was my local sketch of an answer, not a claim on the idea.
 
 This is a demo, not a production orchestrator. It does not call AI provider APIs, send data, or require credentials.
 
 ## Timeline
 
 - **January 22, 2026** - original local prototype built as a visual agent coordination sandbox.
-- **May 16, 2026** - revived and polished as a portfolio-ready demo with Mission Control, provider mix, handoff timeline, artifact cards, screenshots, and Playwright QA.
+- **May 16, 2026** - cleaned up as a public demo with Mission Control, provider mix, handoff timeline, artifact cards, screenshots, and Playwright QA.
 
-That timing is part of the project. This was built from the practical problem of coordinating agent work manually, before this repo had any polished language around "agent workflows" or a public-facing explanation.
+The January build was the working prototype; the May pass made it presentable.
 
 ## Screenshot
 
@@ -31,9 +33,7 @@ That timing is part of the project. This was built from the practical problem of
 
 ## Why It Exists
 
-The original motivation was not to make a cute beach UI. The motivation was that human coordination was becoming the bottleneck.
-
-When multiple assistants are useful for different parts of the work, the missing layer is:
+Human coordination was becoming the bottleneck. When multiple assistants are useful for different parts of the work, the missing layer is:
 
 - who is responsible for what,
 - what each agent is currently doing,

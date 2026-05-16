@@ -1,6 +1,6 @@
 # AGENTS.md - Agent Beach
 
-This repo is a local visual prototype for multi-agent coordination. Treat public-facing copy as portfolio material, not generic product marketing.
+This repo is a sanitized public-safe version of a working local tool for multi-agent coordination. Treat public-facing copy as portfolio material, not generic product marketing.
 
 ## Public Positioning Frame
 
@@ -8,21 +8,19 @@ When writing README, docs, release notes, repo descriptions, or public profile c
 
 - Agent Beach came from a practical workflow problem: manually acting as the middleman between multiple agents became the bottleneck.
 - GPT was the most practical coordination layer available to the builder at the time for routing between agents and holding the coordination thread.
-- The project is a visual sketch of the missing workspace: roles, assignments, handoffs, progress, artifacts, and review state in one place.
+- The project is a working local version of the missing workspace: roles, assignments, handoffs, assigned tasks, command/response flow, progress, artifacts, and review state in one place.
 - The dates matter as provenance:
-  - January 22, 2026: original local prototype.
-  - May 16, 2026: public-demo polish pass with Mission Control, screenshots, and Playwright QA.
+  - January 22, 2026: original working local version.
+  - May 16, 2026: public-safe polish pass with Mission Control, screenshots, and Playwright QA.
 - The tone should be confident but not grandiose. Do not imply that this project invented agent workflows or that nobody else was working on similar ideas.
-- Prefer: "my local sketch of an answer" and "practical coordination problem."
-- Avoid: "first," "pioneered," "before anyone else," "revolutionary," "autonomous magic," or claims that the demo runs real provider agents.
+- Prefer: "working local version," "sanitized public-safe version," and "practical coordination problem."
+- Avoid: "first," "pioneered," "before anyone else," "revolutionary," "autonomous magic," or claims that the public-safe version includes private provider credentials or production data.
 
 ## Product Boundary
 
-- This is a demo, not a production orchestrator.
-- It does not call AI provider APIs.
-- It does not send data.
-- It does not require credentials.
-- It uses fictional/demo state only.
+- This public-safe version does not include private work history, credentials, provider integrations, or production data.
+- The original local tool was used as a working coordination interface.
+- Any public copy should distinguish the original daily-use tool from this sanitized public-safe version.
 
 ## Engineering Checks
 

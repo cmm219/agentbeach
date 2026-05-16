@@ -16,7 +16,7 @@ test("Agent Beach loads and assigns an agent to a workflow zone", async ({ page 
   await expect(page.getByText("Assign to Zone:")).toBeVisible();
   await page.getByTestId("assign-zone-sonnet-strategy-hut").click();
   await page.getByPlaceholder("What should they work on?").fill("Plan the multi-agent handoff demo");
-  await page.getByRole("button", { name: "Send" }).click();
+  await page.getByTestId("agent-sonnet").getByRole("button", { name: "Send" }).click();
 
   await page.getByTestId("agent-sonnet").hover();
   await expect(page.getByText("Current task:")).toBeVisible();
@@ -32,15 +32,21 @@ test("Agent Beach demo mode stages a recruiter-friendly orchestration view", asy
   await page.getByRole("button", { name: "Run Demo" }).click();
 
   await expect(page.getByText("Mission Control")).toBeVisible();
-  await expect(page.getByText("Architecture brief")).toBeVisible();
-  await expect(page.getByText("Implementation packet")).toBeVisible();
-  await expect(page.getByText("Challenge report")).toBeVisible();
-  await expect(page.getByText("Release checklist")).toBeVisible();
+  await expect(page.getByText("Command Console")).toBeVisible();
+  await expect(page.getByText("GPT: Routing work across Strategy, Build, QA, and Launch.")).toBeVisible();
   const missionControl = page.getByTestId("mission-control");
+  await expect(missionControl.getByText("Architecture brief", { exact: true })).toBeVisible();
+  await expect(missionControl.getByText("Implementation packet", { exact: true })).toBeVisible();
+  await expect(missionControl.getByText("Challenge report", { exact: true })).toBeVisible();
+  await expect(missionControl.getByText("Release checklist", { exact: true })).toBeVisible();
   await expect(missionControl.getByTestId("handoff-sonnet")).toContainText("Strategy");
+  await expect(missionControl.getByTestId("handoff-sonnet")).toContainText("Map the orchestration story");
   await expect(missionControl.getByTestId("handoff-gpt4o")).toContainText("Build");
+  await expect(missionControl.getByTestId("handoff-gpt4o")).toContainText("Build the visible workflow surface");
   await expect(missionControl.getByTestId("handoff-grok")).toContainText("QA");
+  await expect(missionControl.getByTestId("handoff-grok")).toContainText("Challenge assumptions");
   await expect(missionControl.getByTestId("handoff-deepseek")).toContainText("Launch");
+  await expect(missionControl.getByTestId("handoff-deepseek")).toContainText("Prepare release checklist");
   await expect(page.getByTestId("surf-progress")).toContainText(/[1-9]\d*%/, { timeout: 3500 });
 });
 
@@ -58,7 +64,7 @@ test("Agent Beach can send the four active platform agents to separate work zone
     await page.getByTestId(`agent-${agentId}`).hover();
     await page.getByTestId(`assign-zone-${agentId}-${zoneId}`).click();
     await page.getByPlaceholder("What should they work on?").fill(task);
-    await page.getByRole("button", { name: "Send" }).click();
+    await page.getByTestId(`agent-${agentId}`).getByRole("button", { name: "Send" }).click();
   }
 
   await expect(page.getByTestId("surf-progress")).toContainText(/[1-9]\d*%/, { timeout: 5500 });

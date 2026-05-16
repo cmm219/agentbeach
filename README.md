@@ -4,6 +4,8 @@ Agent Beach is an early local prototype for coordinating multiple AI agents visu
 
 The point was simple: manually acting as the middleman between agents gets old fast. If different agents are doing planning, building, QA, launch prep, and context gathering, the work needs somewhere to live besides a pile of chat windows. Agent Beach was my attempt to make that coordination visible: roles, assignments, handoffs, progress, artifacts, and review state on one screen.
 
+At the time, GPT was the strongest practical layer I had for orchestrating and running groups of agents. Agent Beach came from that workflow: use GPT as the coordinator, route specialized agents into roles, then make the state of that work visible instead of keeping it scattered across conversations.
+
 This is a demo, not a production orchestrator. It does not call AI provider APIs, send data, or require credentials.
 
 ## Timeline
@@ -39,7 +41,8 @@ When multiple assistants are useful for different parts of the work, the missing
 - what needs review,
 - and what should happen next.
 
-Agent Beach is a visual sketch of that layer.
+GPT was useful as the coordinator, but the coordination itself still needed a workspace. Agent Beach is a visual sketch of that workspace.
+
 
 ## Current Status
 

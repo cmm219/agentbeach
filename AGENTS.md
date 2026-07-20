@@ -10,8 +10,9 @@ When writing README, docs, release notes, repo descriptions, or public profile c
 - GPT was the most practical coordination layer available to the builder at the time for routing between agents and holding the coordination thread.
 - The project is a working local version of the missing workspace: roles, assignments, handoffs, assigned tasks, command/response flow, progress, artifacts, and review state in one place.
 - The dates matter as provenance:
-  - January 22, 2026: original working local version.
+  - Around mid-2024: original working local version, named Agent Beach.
   - May 16, 2026: public-safe polish pass with Mission Control, screenshots, and Playwright QA.
+- A later domain-specific offshoot was separate from the original project. Do not use that offshoot's name or dates as the origin of Agent Beach.
 - The tone should be confident but not grandiose. Do not imply that this project invented agent workflows or that nobody else was working on similar ideas.
 - Prefer: "working local version," "sanitized public-safe version," and "practical coordination problem."
 - Avoid: "first," "pioneered," "before anyone else," "revolutionary," "autonomous magic," or claims that the public-safe version includes private provider credentials or production data.

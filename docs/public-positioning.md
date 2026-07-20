@@ -12,10 +12,10 @@ Agent Beach is that workspace: roles, assignments, assigned tasks, command/respo
 
 ## Timeline To Preserve
 
-- **January 22, 2026** - original working local version built as a visual agent coordination interface.
+- **Around mid-2024** - original working local version, named Agent Beach, built as a visual agent coordination interface.
 - **May 16, 2026** - cleaned up as a public-safe version with Mission Control, provider mix, handoff timeline, artifact cards, screenshots, and Playwright QA.
 
-The dates are useful because they show provenance. They should be presented plainly, not as a claim that this project invented the category.
+The dates are useful because they show provenance. A later domain-specific offshoot was separate from the original Agent Beach project. Present the history plainly, not as a claim that this project invented the category.
 
 ## Tone
 

@@ -13,9 +13,9 @@ This public-safe version is sanitized. It does not include private work history,
 ## Timeline
 
 - **Around mid-2024** - original working local version, named Agent Beach, built as a visual agent coordination interface.
-- **May 16, 2026** - cleaned up as a public-safe version with Mission Control, provider mix, handoff timeline, artifact cards, screenshots, and Playwright QA.
+- **May 16, 2026** - produced the public-safe presentation shown in this repository, with Mission Control, provider mix, handoff timeline, artifact cards, screenshots, and Playwright QA.
 
-The mid-2024 build was the version I used locally; the May 2026 pass made it presentable and safe to show. A later domain-specific offshoot was separate from the original Agent Beach project.
+The mid-2024 build was the version I used locally; the May 2026 pass produced the presentable, public-safe version shown here. A later domain-specific offshoot was separate from the original Agent Beach project.
 
 ## Screenshot
 

@@ -89,6 +89,10 @@ Do not add:
 - customer/user data,
 - local machine-specific secrets.
 
+## Stack
+
+Next.js and React with TypeScript, Tailwind CSS, and Framer Motion for the interface, with Playwright driving the browser interaction tests. There is no backend, database, or provider SDK in this repository.
+
 ## Roadmap
 
 - Persist local sessions.
@@ -96,3 +100,11 @@ Do not add:
 - Add scenario presets for PRD review, PR QA, design review, and release prep.
 - Add optional provider adapters behind explicit local config.
 - Keep human review and explicit approval gates visible in the UI.
+
+## Case study
+
+How this fits the wider agentic-engineering workflow: [chris-portfolio-97r.pages.dev/case-studies/agentic-engineering](https://chris-portfolio-97r.pages.dev/case-studies/agentic-engineering/)
+
+## License
+
+No license has been granted for this repository. It is published so the work can be read and run locally for evaluation; all rights are reserved by the author.
